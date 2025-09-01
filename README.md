@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💬 Next.js Chat App
 
-## Getting Started
+A simple real-time style chat application built with **Next.js 13+ App Router**.  
+It includes **authentication (login/logout)**, a modern **UI with custom CSS only**, and a fully functional **messages API**.  
 
-First, run the development server:
+---
 
-```bash
+## 🚀 Features
+- **Authentication**
+  - Users can log in with a username.
+  - Logout option in both navbar and chat screen.
+- **Chat Room**
+  - Send and view messages in a global chat.
+  - Messages are stored in-memory via API routes.
+  - Auto-refresh every few seconds.
+- **Navigation**
+  - Modern Navbar with Home and Chat links.
+  - Footer included for a complete layout.
+- **UI/UX**
+  - Designed with **custom CSS (globals.css only)**.
+  - Smooth transitions, hover effects, and animations.
+  - Professional button & nav styling.
+
+---
+
+## 🛠 Tech Stack
+- **Next.js 13+** (App Router)
+- **React (Client Components)**
+- **Custom CSS** (no Tailwind or frameworks)
+- **API Routes** for messages (GET/POST)
+
+---
+
+## 📂 Project Structure
+
+app/
+├─ api/
+│ └─ messages/
+│ └─ route.js # API endpoint for messages
+├─ components/
+│ ├─ Navbar.js # Navbar with Home/Chat links + Logout
+│ ├─ Footer.js # Footer for layout
+│ ├─ Login.js # Login form
+│ ├─ ChatBox.js # Chat room UI + message form
+│ └─ Message.js # Single message component
+├─ layout.js # Global layout with Navbar & Footer
+├─ page.js # Home page
+└─ chat/
+└─ page.js # Chat page
+public/
+└─ favicon.ico
+styles/
+└─ globals.css # All custom styles
+
+
+---
+
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/nextjs-chat-app.git
+   cd nextjs-chat-app
+
+
+npm install
+# or
+yarn install
+
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+http://localhost:3000
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+📖 Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Go to Home page → Login with any username.
 
-## Learn More
+Navigate to the Chat page.
 
-To learn more about Next.js, take a look at the following resources:
+Send messages and view others.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Logout anytime using the navbar or chat screen.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+🔮 Future Improvements
 
-## Deploy on Vercel
+Persist messages with a database (e.g., MongoDB, PostgreSQL).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Real-time updates using WebSockets or Next.js server actions.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Add private chats & multiple rooms.
+
+Improve authentication (OAuth, JWT, NextAuth).
+
+📝 License
+
+This project is open-source 
+created by Ahmed Ayoub
